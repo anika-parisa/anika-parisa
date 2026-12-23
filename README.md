@@ -7,7 +7,7 @@ Artificial Intelligence Systems student at VILNIUS TECH, specializing in Softwar
 | Project | What I worked on | Links |
 | --- | --- | --- |
 | **Campus Policy Assistant** | Source-backed answer extraction, refusal logic, FastAPI and Gradio integration for a team research prototype. Answers remain experimental and are not official university advice. | [Repository](https://github.com/anika-parisa/campus-policy-assistant) · [Live prototype](https://campus-policy-assistant-anika.onrender.com) |
-| **Smart Waste-Sorting Assistant** | Dataset preparation, auditing and leakage-aware splits for a team deep learning course project. The repository documents the model pipeline; a trained model artifact is still needed for a public live demo. | [Team repository](https://github.com/vrnhrr/waste-sorting-assistant) |
+| **Smart Waste-Sorting Assistant** | Dataset preparation, label auditing and leakage-aware splits; trained and evaluated two Compact-dataset ResNet18 variants for a team deep learning course project. The repository documents the model pipeline; a trained model artifact is still needed for a public live demo. | [Team repository](https://github.com/vrnhrr/waste-sorting-assistant) |
 | **Portfolio Website Development** | University frontend coursework using HTML, CSS and JavaScript. The repository includes a separate music player exercise. | [Repository](https://github.com/anika-parisa/portfolio-lab2) |
 
 ## Hackathon work
